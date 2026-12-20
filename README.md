@@ -1,10 +1,10 @@
 # Łukasz
 
-CS student at ETH Zürich. I like building things with graphics, 3D, and simulations. Additionally, I work on backend systems and cloud infrastructure.
+CS student at ETH Zürich. I'm interested in machine learning and through it complex systems, especially in biology and neuroscience. I like building things with graphics, 3D and simulations, and I also work on backend systems and cloud infrastructure.
 
 ## Now
 
--  Currently building a multi-model orchestration app on AWS 
+-  Building a multi-model orchestration app on AWS 
 
 ## Projects
 
@@ -13,7 +13,7 @@ CS student at ETH Zürich. I like building things with graphics, 3D, and simulat
 
 ## Tech
 
-Languages: TypeScript, Python, Rust<br>
+Languages: Python, TypeScript, Rust, C, PostgreSQL<br>
 Web: Vue / Nuxt, React / Next, Node, Three.js / WebGL<br>
 Infra: AWS, Docker, Git
 
