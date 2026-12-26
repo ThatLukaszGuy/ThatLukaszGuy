@@ -4,7 +4,7 @@ CS student at ETH Zürich. I'm interested in machine learning and through it com
 
 ## Now
 
--  Building a multi-model orchestration app on AWS 
+-  Building a multi-model orchestration app on AWS, checkout: **[Azono](https://www.azono-scan.com/)** :)
 
 ## Projects
 
